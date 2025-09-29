@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practic</title>
+</head>
+<body style="background-color: #a9a9a9;">
+    <!-- table>tr*9>td*5 -->
+    <table width="700" bgcolor="white"  align="center" cellpadding="10" cellspacing="0" >
+        <!-- First Row attached logo & buttons -->
+        <tr>
+            <td colspan="3">
+                <img src="/asset/barca logo.png" alt="Barca Logo" height="80 px">
+            </td>
+            <td colspan="3" align="right">
+                <button>Home</button>
+                <button>About</button>
+                <button>Gallery</button>
+                <button>Contact</button>
+            </td>
+        </tr>
+        <!-- 2nd Row attached marquee -->
+        <tr>
+            <td colspan="6">
+                <marquee behavior="scroll" direction="left" style="background-color: black; color: white; padding: 10;" scrollamount="6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias maxime nostrum distinctio. Et modi soluta unde non a, optio eveniet ea asperiores, doloremque ipsam placeat est sint iste officia cum.</marquee>
+            </td>
+            
+        </tr>
+        <!-- 3rd Row attached image (like banner) -->
+        <tr>
+            <td colspan="6">
+                <img src="/asset/Barça team.jpeg" alt="Barca Team" width="100%" height="320">
+                <hr>
+            </td>
+           
+        </tr>
+        <!-- 4th Row attached heading -->
+        <tr>
+            <td colspan="6">
+                <h1 style="text-align: center;">Barcelona</h1>
+            </td>
+            
+        </tr>
+        <!-- 5th Row attached 3 images with text & button -->
+        <tr style="text-align: center;">
+            <td colspan="2">
+                <img src="./asset/leo messi.jpeg" alt="Messi" width="100%" height="300">
+                <h2>Lionel Messi</h2>
+                <p >Lorem ipsum dolor, sit amet consectetur adipisicing elit. Cum modi omnis velit magni illo enim reiciendis accusamus, pariatur aperiam, impedit, officia voluptatem sapiente autem dolor delectus tempore corporis eligendi fugit!</p>
+                <button>Read More</button>
+            </td>
+            <td colspan="2">
+                <img src="./asset/Suarez⁹.jpeg" alt="Suarez" width="100%" height="300">
+                <h2>Luis Suarez</h2>
+                <p >Lorem ipsum dolor, sit amet consectetur adipisicing elit. Cum modi omnis velit magni illo enim reiciendis accusamus, pariatur aperiam, impedit, officia voluptatem sapiente autem dolor delectus tempore corporis eligendi fugit!</p>
+                <button>Read More</button>
+            </td>
+            <td colspan="2">
+                <img src="./asset/neymar.jpeg" alt="Neymar" width="100%" height="300">
+                <h2>Neymar Jr.</h2>
+                <p >Lorem ipsum dolor, sit amet consectetur adipisicing elit. Cum modi omnis velit magni illo enim reiciendis accusamus, pariatur aperiam, impedit, officia voluptatem sapiente autem dolor delectus tempore corporis eligendi fugit!</p>
+                <button>Read More</button>
+            </td>
+            
+        </tr>
+        <!-- 6th Row attached horizontal line -->
+        <tr>
+            <td colspan="6"><hr></td>
+            
+        </tr>
+        <!-- 7th Row attached contact us -->
+        <tr align="center">
+            <td colspan="6">
+                <h2><u>Contact US</u></h2>
+            </td>
+            
+        </tr>
+        <!-- 8th Row attached form & address -->
+        <tr>
+            <td colspan="3" align="right">
+                <form action="">
+                    <label for="yn">Your Name</label>
+                    <br>
+                    <input type="text" placeholder="Enter Your Name" id="yn"><br><br>
+                    <label for="mail">Your Email</label>
+                    <br>
+                    <input type="email" placeholder="Enter Your Email" id="mail"><br><br>
+                    <label for="message">Your Message</label>
+                    <br>
+                    <textarea name="" id="message" rows="5" cols="21"></textarea>
+                </form>
+                <br>
+                <button>Send Message</button>
+            </td>
+
+            <td colspan="3" valign="top">
+                <table style="font-style: italic;">
+                    <tr valign="top">
+                        <td>Address</td>
+                        <td>:</td>
+                        <td>9 Sher-E-Bang Road,<br>
+                            Hazaribagh,<br>
+                            Dhaka-1209 </td>
+                    </tr>
+                    <tr valign="top">
+                        <td>Mobile</td>
+                        <td>:</td>
+                        <td>+880 1234-56xxxx</td>
+                    </tr>
+                    <tr valign="top">
+                        <td>Email</td>
+                        <td>:</td>
+                        <td>info@example.com</td>
+                    </tr>
+                    <tr valign="top">
+                        <td>Facebook</td>
+                        <td>:</td>
+                        <td> <a href="https//facebook.com/example">facebook.com</a></td>
+                    </tr>
+                    <tr valign="top">
+                        <td>Website</td>
+                        <td>:</td>
+                        <td><a href="https://mywebsit.com">My website</a></td>
+                    </tr>
+                    <tr valign="top">
+                        <td>Birth of Date</td>
+                        <td>:</td>
+                        <td>1st January 2000</td>
+                    </tr>
+                    <tr valign="top">
+                        <td>Country</td>
+                        <td>:</td>
+                        <td>Bangladesh</td>
+                    </tr>
+                </table>
+            </td>
+            
+        </tr>
+        <!-- 9th Row attached google map using iframe -->
+        <tr>
+            <td colspan="6">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1546.2247774267018!2d90.37772897388285!3d23.752834425642217!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b9a0bc1efc75%3A0x499a84cd3e56a61a!2sHotel%20Nandini!5e1!3m2!1sen!2sbd!4v1759093490280!5m2!1sen!2sbd" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </td>
+            
+        </tr>
+        <!-- 10th Row attached footer & copyright -->
+        <tr style="background-color: black; color: white;">
+            <td colspan="6">
+                <p align="center">Copyright &copy;|2025|All Rights Reserved</p>
+            </td>
+            
+        </tr>
+    </table>
+</body>
+</html>
